@@ -18,7 +18,7 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
     id: 'aladia',
     company: 'Aladia',
-    role: 'Full Stack Developer',
+    role: 'QA Engineer and Full Stack Developer',
     type: 'Full Stack',
     description: 'Contributed to building Aladia, an all-in-one educational platform that empowers learners and instructors with AI-powered course creation, live events, collaborative spaces, and seamless communication tools.',
     achievements: [
